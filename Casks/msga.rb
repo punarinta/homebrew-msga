@@ -5,9 +5,9 @@
 cask "msga" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "50,2026-12-01"
-  sha256 arm:   "a0ff40abf814fca852f3398f253d5918e22ef72addf164922486d8450329823b",
-         intel: "f5465a52726b792954b42f031d5bbcd6072b178a1eb2e34ee5e4623d055f4690"
+  version "51,2026-12-04"
+  sha256 arm:   "ca5d9deb99a72c2f03ce49d884626c4a424ac429f71cbfe6158b9181c1d61ab7",
+         intel: "22248be88354d798936754b52097a854317a9dcfb75757118497ff2d5459c0a8"
 
   url "https://github.com/punarinta/make-slack-great-again/releases/download/#{version.csv.second}/msga-macos-#{arch}.dmg"
   name "msga"
